@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sreehari R
 
-<!--
-**sreehariradhakrishnan2000/sreehariradhakrishnan2000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer from Kerala, India, with 3+ years of experience.
+I build web apps and REST APIs, including healthcare software (HIS/EHR).
 
-Here are some ideas to get you started:
+**Stack:** Node.js, NestJS, Express, TypeScript | Angular, React, Next.js | PHP (Laravel, Symfony, CodeIgniter) | PostgreSQL, MySQL, MongoDB | Docker, AWS, RabbitMQ
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I've built
+
+- [CargoFlow](https://3d-truck.sreehariradhakrishnan2000.workers.dev): 3D truck load planning
+- [rankpsc.in](https://rankpsc.in): AI-powered Kerala PSC exam prep
+- [MandapamBook](https://github.com/sreehariradhakrishnan2000/MandapamBook): venue booking marketplace
+
+## Contact
+
+[Portfolio](https://sreehari-portfolio.sreehariradhakrishnan2000.workers.dev) | [LinkedIn](https://www.linkedin.com/in/sreehari-r-685362240/) | sreehariradhakrishnan2000@gmail.com
+
+Open to full-time roles and freelance work.
